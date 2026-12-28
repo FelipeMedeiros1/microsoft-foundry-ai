@@ -51,3 +51,9 @@ docs/
 - `docs/qa-agent-strategy.md`: estrategia para evolucao do agente de QA.
 - `docs/test-deploy-integrate-agents.md`: guia para testar, implantar, publicar e integrar agentes.
 - `docs/tools-overview.md`: visao geral sobre ferramentas no Foundry, tipos, exemplos e boas praticas.
+
+## Quality Insights
+A definição e as instruções do agente agora incluem análise de resultados e
+pipelines flaky, com exemplos sintéticos de avaliação. Consulte
+[docs/quality-insights.md](docs/quality-insights.md). Execute os prompts no
+Playground autorizado; não há garantia de resultado ou implantação do Foundry.
